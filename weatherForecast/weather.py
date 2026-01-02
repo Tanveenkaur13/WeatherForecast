@@ -198,7 +198,7 @@ frm = tk.Frame(root, padx=10, pady=10)
 frm.pack(fill=tk.BOTH, expand=True)
 
 tk.Label(frm, text="City:").grid(row=0, column=0, sticky="w")
-city_var = tk.StringVar(value="London")
+city_var = tk.StringVar(value="Delhi")
 city_entry = tk.Entry(frm, textvariable=city_var, width=30)
 city_entry.grid(row=0, column=1, padx=(5, 10))
 
@@ -212,5 +212,6 @@ root.bind("<Return>", lambda event: get_weather_action())
 
 if not API_KEY:
     output.insert(tk.END, "API key not set. Set OPENWEATHER_API_KEY env var or edit API_KEY in this script.\n")
+
 
 root.mainloop()
